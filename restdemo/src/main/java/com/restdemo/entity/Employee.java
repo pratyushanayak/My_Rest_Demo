@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import lombok.Data;
 
 @Entity
-@Table(name="employee")
+@Table(name="employee77")
 @Data
 public class Employee {
     @Id
