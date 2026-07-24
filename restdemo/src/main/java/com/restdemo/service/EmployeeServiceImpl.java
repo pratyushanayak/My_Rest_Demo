@@ -23,6 +23,7 @@ public class EmployeeServiceImpl implements EmployeeServiceInterface{
         Employee employeeEntity = new Employee();
         BeanUtils.copyProperties(employee, employeeEntity);
         employeeRepository.save(employeeEntity);
+        System.out.println("pratyush");
         return "Employee added successfully with id: " + employeeEntity.getId();
     }
 
