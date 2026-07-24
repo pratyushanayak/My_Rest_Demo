@@ -20,6 +20,7 @@ public class EmployeeController {
     @PostMapping("/addemployee")
     public ResponseEntity<ApiResponse> createEmployee(@RequestBody EmployeeDto employee)
     {
+        System.out.println("create employee called");
         String msg=employeeService.addEmployee(employee);
         ApiResponse apiResponse = new ApiResponse();
         apiResponse.setMessage("Employee added successfully");
